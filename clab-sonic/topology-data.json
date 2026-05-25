@@ -1,0 +1,547 @@
+{
+  "name": "sonic",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "",
+      "mgmt": {
+        "network": "clab",
+        "bridge": "br-153733fda4e5",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "ipv6-subnet": "3fff:172:20:20::/64",
+        "ipv6-gw": "3fff:172:20:20::1",
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": [],
+  "nodes": {
+    "H1": {
+      "index": "0",
+      "shortname": "H1",
+      "longname": "H1",
+      "fqdn": "H1.sonic.io",
+      "group": "",
+      "labdir": "/home/ashakra/Labs/sonic/clab-sonic/H1",
+      "kind": "linux",
+      "image": "multitool",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.9",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::9",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-153733fda4e5",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/ashakra/Labs/sonic/clab-sonic/H1",
+        "clab-node-longname": "H1",
+        "clab-node-name": "H1",
+        "clab-node-type": "",
+        "clab-owner": "ashakra",
+        "clab-topo-file": "/home/ashakra/Labs/sonic/sonic.yml",
+        "containerlab": "sonic"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "H2": {
+      "index": "1",
+      "shortname": "H2",
+      "longname": "H2",
+      "fqdn": "H2.sonic.io",
+      "group": "",
+      "labdir": "/home/ashakra/Labs/sonic/clab-sonic/H2",
+      "kind": "linux",
+      "image": "multitool",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.3",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::3",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-153733fda4e5",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/ashakra/Labs/sonic/clab-sonic/H2",
+        "clab-node-longname": "H2",
+        "clab-node-name": "H2",
+        "clab-node-type": "",
+        "clab-owner": "ashakra",
+        "clab-topo-file": "/home/ashakra/Labs/sonic/sonic.yml",
+        "containerlab": "sonic"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "H3": {
+      "index": "2",
+      "shortname": "H3",
+      "longname": "H3",
+      "fqdn": "H3.sonic.io",
+      "group": "",
+      "labdir": "/home/ashakra/Labs/sonic/clab-sonic/H3",
+      "kind": "linux",
+      "image": "multitool",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.2",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::2",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-153733fda4e5",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/ashakra/Labs/sonic/clab-sonic/H3",
+        "clab-node-longname": "H3",
+        "clab-node-name": "H3",
+        "clab-node-type": "",
+        "clab-owner": "ashakra",
+        "clab-topo-file": "/home/ashakra/Labs/sonic/sonic.yml",
+        "containerlab": "sonic"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "Leaf1": {
+      "index": "3",
+      "shortname": "Leaf1",
+      "longname": "Leaf1",
+      "fqdn": "Leaf1.sonic.io",
+      "group": "",
+      "labdir": "/home/ashakra/Labs/sonic/clab-sonic/Leaf1",
+      "kind": "dell_sonic",
+      "image": "dsonic",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.6",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::6",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-153733fda4e5",
+        "clab-node-group": "",
+        "clab-node-kind": "dell_sonic",
+        "clab-node-lab-dir": "/home/ashakra/Labs/sonic/clab-sonic/Leaf1",
+        "clab-node-longname": "Leaf1",
+        "clab-node-name": "Leaf1",
+        "clab-node-type": "",
+        "clab-owner": "ashakra",
+        "clab-topo-file": "/home/ashakra/Labs/sonic/sonic.yml",
+        "containerlab": "sonic"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 5000,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "Leaf2": {
+      "index": "4",
+      "shortname": "Leaf2",
+      "longname": "Leaf2",
+      "fqdn": "Leaf2.sonic.io",
+      "group": "",
+      "labdir": "/home/ashakra/Labs/sonic/clab-sonic/Leaf2",
+      "kind": "dell_sonic",
+      "image": "dsonic",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.5",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::5",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-153733fda4e5",
+        "clab-node-group": "",
+        "clab-node-kind": "dell_sonic",
+        "clab-node-lab-dir": "/home/ashakra/Labs/sonic/clab-sonic/Leaf2",
+        "clab-node-longname": "Leaf2",
+        "clab-node-name": "Leaf2",
+        "clab-node-type": "",
+        "clab-owner": "ashakra",
+        "clab-topo-file": "/home/ashakra/Labs/sonic/sonic.yml",
+        "containerlab": "sonic"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 5000,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "Leaf3": {
+      "index": "5",
+      "shortname": "Leaf3",
+      "longname": "Leaf3",
+      "fqdn": "Leaf3.sonic.io",
+      "group": "",
+      "labdir": "/home/ashakra/Labs/sonic/clab-sonic/Leaf3",
+      "kind": "nokia_srlinux",
+      "image": "ghcr.io/nokia/srlinux:25.10.2",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.8",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::8",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "1a:a0:05:00:00:00",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-153733fda4e5",
+        "clab-node-group": "",
+        "clab-node-kind": "nokia_srlinux",
+        "clab-node-lab-dir": "/home/ashakra/Labs/sonic/clab-sonic/Leaf3",
+        "clab-node-longname": "Leaf3",
+        "clab-node-name": "Leaf3",
+        "clab-node-type": "ixr-d2l",
+        "clab-owner": "ashakra",
+        "clab-topo-file": "/home/ashakra/Labs/sonic/sonic.yml",
+        "containerlab": "sonic"
+      },
+      "port-bindings": [
+      ]
+    },
+    "Spine1": {
+      "index": "6",
+      "shortname": "Spine1",
+      "longname": "Spine1",
+      "fqdn": "Spine1.sonic.io",
+      "group": "",
+      "labdir": "/home/ashakra/Labs/sonic/clab-sonic/Spine1",
+      "kind": "dell_sonic",
+      "image": "dsonic",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.4",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::4",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-153733fda4e5",
+        "clab-node-group": "",
+        "clab-node-kind": "dell_sonic",
+        "clab-node-lab-dir": "/home/ashakra/Labs/sonic/clab-sonic/Spine1",
+        "clab-node-longname": "Spine1",
+        "clab-node-name": "Spine1",
+        "clab-node-type": "",
+        "clab-owner": "ashakra",
+        "clab-topo-file": "/home/ashakra/Labs/sonic/sonic.yml",
+        "containerlab": "sonic"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 5000,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "Spine2": {
+      "index": "7",
+      "shortname": "Spine2",
+      "longname": "Spine2",
+      "fqdn": "Spine2.sonic.io",
+      "group": "",
+      "labdir": "/home/ashakra/Labs/sonic/clab-sonic/Spine2",
+      "kind": "dell_sonic",
+      "image": "dsonic",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.7",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::7",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-153733fda4e5",
+        "clab-node-group": "",
+        "clab-node-kind": "dell_sonic",
+        "clab-node-lab-dir": "/home/ashakra/Labs/sonic/clab-sonic/Spine2",
+        "clab-node-longname": "Spine2",
+        "clab-node-name": "Spine2",
+        "clab-node-type": "",
+        "clab-owner": "ashakra",
+        "clab-topo-file": "/home/ashakra/Labs/sonic/sonic.yml",
+        "containerlab": "sonic"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 5000,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        }
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "Spine1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:82:df:70",
+          "peer": "z"
+        },
+        "z": {
+          "node": "Leaf1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:96:39:b9",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "Spine1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:1e:ef:22",
+          "peer": "z"
+        },
+        "z": {
+          "node": "Leaf2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:9a:75:ef",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "Spine2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:ef:63:32",
+          "peer": "z"
+        },
+        "z": {
+          "node": "Leaf1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:0b:5a:37",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "Spine2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:4d:e6:89",
+          "peer": "z"
+        },
+        "z": {
+          "node": "Leaf2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:6f:48:9d",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "Spine1",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:8e:c8:2b",
+          "peer": "z"
+        },
+        "z": {
+          "node": "Leaf3",
+          "interface": "e1-1",
+          "mac": "aa:c1:ab:87:69:b6",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "Spine2",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:d9:8d:51",
+          "peer": "z"
+        },
+        "z": {
+          "node": "Leaf3",
+          "interface": "e1-2",
+          "mac": "aa:c1:ab:25:51:80",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "Leaf1",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:21:54:a3",
+          "peer": "z"
+        },
+        "z": {
+          "node": "H1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:6f:01:7c",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "Leaf2",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:17:4d:73",
+          "peer": "z"
+        },
+        "z": {
+          "node": "H2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:7b:d2:34",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "H3",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:83:52:e9",
+          "peer": "z"
+        },
+        "z": {
+          "node": "Leaf3",
+          "interface": "e1-3",
+          "mac": "aa:c1:ab:df:fe:3e",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}

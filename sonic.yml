@@ -1,0 +1,45 @@
+name: sonic
+prefix: ""
+topology:
+  nodes:
+    Spine1:
+      kind: dell_sonic
+      image: dsonic 
+      startup-config: /home/ashakra/Labs/sonic/clab-sonic/Spine1/config/config_db.json
+    Spine2:
+      kind: dell_sonic
+      image: dsonic 
+      startup-config: /home/ashakra/Labs/sonic/clab-sonic/Spine2/config/config_db.json
+    Leaf1:
+      kind: dell_sonic
+      image: dsonic 
+      startup-config: /home/ashakra/Labs/sonic/clab-sonic/Leaf1/config/config_db.json
+    Leaf2:
+      kind: dell_sonic
+      image: dsonic 
+      startup-config: /home/ashakra/Labs/sonic/clab-sonic/Leaf2/config/config_db.json
+    Leaf3:
+      kind: nokia_srlinux
+      image: ghcr.io/nokia/srlinux:25.10.2
+    H1:
+      kind: linux
+      image: multitool
+    H2:
+      kind: linux
+      image: multitool
+    H3:
+      kind: linux
+      image: multitool
+  links:
+    - endpoints: ["Spine1:eth1", "Leaf1:eth1"]
+    - endpoints: ["Spine1:eth2", "Leaf2:eth1"]
+    - endpoints: ["Spine2:eth1", "Leaf1:eth2"]
+    - endpoints: ["Spine2:eth2", "Leaf2:eth2"]
+    - endpoints: ["Spine1:eth3", "Leaf3:e1-1"]
+    - endpoints: ["Spine2:eth3", "Leaf3:e1-2"]
+
+    - endpoints: ["Leaf1:eth3", "H1:eth1"]
+    - endpoints: ["Leaf2:eth3", "H2:eth2"]
+    - endpoints: ["H3:eth1", "Leaf3:e1-3"]
+
+
